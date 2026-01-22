@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Reset & Căn bản */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; background-color: #f9fafb; padding: 50px 20px; }
+
+/* Tiêu đề chính */
+.pricing-header { text-align: center; margin-bottom: 50px; }
+.pricing-header .badge { background: #e0e7ff; color: #4f46e5; padding: 4px 12px; border-radius: 6px; font-size: 12px; font-weight: bold; }
+.pricing-header h1 { font-size: 32px; margin: 15px 0; color: #1f2937; }
+.pricing-header p { color: #6b7280; }
+
+/* Bố cục Grid */
+.pricing-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Card chung */
+.pricing-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    flex: 1;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    transition: transform 0.3s ease;
+}
+
+.pricing-card:hover { transform: translateY(-10px); }
+
+/* Card nổi bật (Chuyên nghiệp) */
+.pricing-card.featured {
+    border: 2px solid #4f46e5;
+    position: relative;
+}
+
+/* Typography trong card */
+.pricing-card h3 { font-size: 20px; margin-bottom: 20px; color: #111827; }
+.price { font-size: 36px; font-weight: bold; color: #4f46e5; margin-bottom: 25px; border-bottom: 1px solid #f3f4f6; padding-bottom: 20px; }
+.price span { font-size: 14px; color: #9ca3af; font-weight: normal; }
+.price-blue { color: #4f46e5; }
+
+/* Danh sách tính năng */
+.features { list-style: none; text-align: left; margin-bottom: 30px; }
+.features li { margin-bottom: 12px; font-size: 14px; color: #4b5563; position: relative; padding-left: 25px; }
+
+/* Icon dấu tích xanh */
+.features li.check::before {
+    content: '✔';
+    position: absolute;
+    left: 0;
+    color: #10b981;
+    font-weight: bold;
+}
+
+/* Nút bấm */
+button { width: 100%; padding: 12px; border-radius: 6px; cursor: pointer; font-weight: 500; transition: 0.3s; }
+.btn-outline { background: white; border: 1px solid #4f46e5; color: #4f46e5; }
+.btn-outline:hover { background: #f5f7ff; }
+.btn-solid { background: #2b6df2; border: none; color: white; }
+.btn-solid:hover { background: #1e56c8; }
+    </style>
+</head>
+<body>
+    <div class="pricing-container">
+    <div class="pricing-header">
+        <span class="badge">Bảng giá</span>
+        <h1>Chọn gói phù hợp với bạn</h1>
+        <p>Linh hoạt và phù hợp với mọi nhu cầu học tập</p>
+    </div>
+
+    <div class="pricing-grid">
+        <div class="pricing-card">
+            <h3>Cơ bản</h3>
+            <div class="price">499.000đ<span>/tháng</span></div>
+            <ul class="features">
+                <li>Truy cập 50+ khóa học</li>
+                <li>Học trên mọi thiết bị</li>
+                <li>Hỗ trợ cộng đồng</li>
+                <li>Chứng chỉ</li>
+                <li>Hỗ trợ 1-1</li>
+            </ul>
+            <button class="btn-outline">Chọn gói</button>
+        </div>
+
+        <div class="pricing-card featured">
+            <h3>Chuyên nghiệp</h3>
+            <div class="price">999.000đ<span>/tháng</span></div>
+            <ul class="features">
+                <li class="check">Truy cập tất cả khóa học</li>
+                <li class="check">Học trên mọi thiết bị</li>
+                <li class="check">Hỗ trợ cộng đồng</li>
+                <li class="check">Chứng chỉ sau mỗi khóa học</li>
+                <li class="check">Hỗ trợ 1-1 với mentor</li>
+            </ul>
+            <button class="btn-solid">Chọn gói</button>
+        </div>
+
+        <div class="pricing-card">
+            <h3>Doanh nghiệp</h3>
+            <div class="price price-blue">Liên hệ</div>
+            <ul class="features">
+                <li class="check">Tất cả tính năng Pro</li>
+                <li class="check">Quản lý nhóm học viên</li>
+                <li class="check">Báo cáo tiến độ chi tiết</li>
+                <li class="check">Khóa học tùy chỉnh</li>
+                <li class="check">Hỗ trợ chuyên dụng</li>
+            </ul>
+            <button class="btn-outline">Liên hệ</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>

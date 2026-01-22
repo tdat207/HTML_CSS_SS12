@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+        }
+        .card{
+            background:linear-gradient(135deg, #6a82fb, #fc5c7d);
+            color:white;
+            height:180px;
+            display:flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card .banner{
+            position: absolute;
+            top:10px;
+            right:15px;
+            font-size: 14px;
+        }
+        .card .menu{
+            font-size: 50px;
+            font-weight: bold;
+        }
+        .info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .info .title {
+            background: #f0f3ff;
+            color: #5a67d8;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .rating { 
+            font-size: 14px; 
+            font-weight: bold; 
+            color: #444; 
+        }
+        .langua {  
+            font-size: 20px;
+            margin: 10px 0;
+            color: #333;
+        }
+        .stats{
+            font-size: 14px;
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+        .divider { 
+                border: 0; 
+                border-top: 1px solid #eee; 
+                margin: 15px 0; 
+        }
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .footer .detail{
+            font-size: 20px;
+            font-weight: bold;
+            color: #5a67d8;
+        }
+        .footer .price{
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <hearder class="hearder">
+        <div class="card">
+        <span class="banner">Bán chạy</span>
+        <div class="menu">&lt;/&gt</div>
+        </div>
+        <div class="info">
+            <span class="title">Lập trình</span>
+            <span>⭐ 4.9 </span>
+        </div>
+        <h3 class="langua">Lập trình Web Full Stack</h3>
+        <p class="stats">Học lập trình web từ cơ bản đến nâng cao với các công nghệ hiện đại nhất </p>
+        <div class="stats">
+            <span>🕒 40 giờ</span>
+            <span>👥 12K+ học viên</span>
+        </div>
+        <hr class="divider">
+        <div class="footer">
+            <span class="detail">2.990.000đ</span>
+            <button class="price">xem chi tiết</button>
+        </div>
+    </hearder>
+</body>
+</html>

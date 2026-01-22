@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .faq-section {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.faq-header { text-align: center; margin-bottom: 40px; }
+.faq-badge { background: #e0e7ff; color: #4f46e5; padding: 5px 15px; border-radius: 6px; font-size: 13px; font-weight: bold; }
+.faq-header h1 { font-size: 36px; margin: 20px 0; color: #1f2937; }
+.faq-header p { color: #6b7280; font-size: 18px; }
+
+.faq-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+/* Kiểu dáng cho từng mục câu hỏi */
+details {
+    border-bottom: 1px solid #f3f4f6;
+    transition: all 0.3s ease;
+}
+
+summary {
+    padding: 20px 25px;
+    list-style: none; /* Ẩn mũi tên mặc định của trình duyệt */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 500;
+    color: #374151;
+    font-size: 16px;
+}
+
+/* Hiệu ứng khi câu hỏi đang mở (như ảnh bạn gửi) */
+details[open] summary {
+    background-color: #6366f1;
+    color: white;
+}
+
+.content {
+    padding: 20px 25px;
+    line-height: 1.6;
+    color: #4b5563;
+    background-color: #ffffff;
+}
+
+/* Tạo mũi tên V xuống */
+summary::after {
+    content: '';
+    width: 10px;
+    height: 10px;
+    border-right: 2px solid #9ca3af;
+    border-bottom: 2px solid #9ca3af;
+    transform: rotate(45deg);
+    transition: 0.3s;
+}
+
+/* Xoay mũi tên khi mở */
+details[open] summary::after {
+    border-color: white;
+    transform: rotate(-135deg);
+}
+    </style>
+</head>
+<body>
+    <section class="faq-section">
+    <div class="faq-header">
+        <span class="faq-badge">Câu hỏi thường gặp</span>
+        <h1>Bạn có thắc mắc?</h1>
+        <p>Chúng tôi sẵn sàng giải đáp mọi thắc mắc của bạn</p>
+    </div>
+
+    <div class="faq-container">
+        <details open>
+            <summary>Tôi có thể học trên điện thoại không? <span class="icon"></span></summary>
+            <div class="content">
+                Có, nền tảng của chúng tôi hoàn toàn tương thích với mọi thiết bị bao gồm điện thoại, tablet và máy tính. Bạn có thể học mọi lúc, mọi nơi.
+            </div>
+        </details>
+
+        <details>
+            <summary>Chứng chỉ có được công nhận không? <span class="icon"></span></summary>
+            <div class="content">
+                Chứng chỉ của EduLearn được các đối tác tuyển dụng trong ngành công nghệ đánh giá cao và có giá trị xác nhận kỹ năng thực tế của bạn.
+            </div>
+        </details>
+
+        <details>
+            <summary>Tôi có thể hoàn tiền nếu không hài lòng? <span class="icon"></span></summary>
+            <div class="content">
+                Chúng tôi có chính sách hoàn tiền trong vòng 7 ngày đầu tiên nếu bạn cảm thấy khóa học không phù hợp với nhu cầu.
+            </div>
+        </details>
+        
+        <details>
+            <summary>Làm thế nào để liên hệ với giảng viên? <span class="icon"></span></summary>
+            <div class="content">
+                Bạn có thể trao đổi trực tiếp với giảng viên thông qua hệ thống tin nhắn nội bộ hoặc tham gia vào các buổi livestream giải đáp hàng tuần dành riêng cho học viên.
+            </div>
+        </details>
+
+        <details>
+            <summary>Tôi có thể tải video về để xem offline không? <span class="icon"></span></summary>
+            <div class="content">
+                Có, ứng dụng di động của chúng tôi hỗ trợ tính năng "Tải về" để bạn có thể học tập ngay cả khi không có kết nối internet.
+            </div>
+        </details>
+        </div>
+</section>
+</body>
+</html>

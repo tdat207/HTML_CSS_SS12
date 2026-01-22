@@ -1,0 +1,182 @@
+/* 
+1. RESET CSS
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    background: linear-gradient(90deg, #0d6efd, #0b5ed7);
+    display: flex;
+    height: 64px;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.header h1{
+    color: white;
+    font-weight: bold;
+}
+
+.header .search{
+    width: 400px;
+    height: 32px;
+}
+
+.header .search input{
+    width: 100%;
+    padding: 8px 16px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+}
+
+.header .search input::placeholder{
+    color: red;
+    padding: left 5px;
+}
+
+.header nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    margin: 10px;
+}
+
+.header .menu{
+    display: none;
+}
+main{
+    flex-direction: column;
+    background-color: #dbdbdb;
+    padding:0px 100px 0px 200px;
+}
+main .hero{
+    background-color: white;
+    display:flex;
+    justify-content: space-between;
+    padding: 40px;
+    border: 1px solid #dbdbdb;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-radius: 15px;
+    margin: 30px 0;
+}
+main .hero .progres{
+    height:20px;
+    width:180px;
+    -webkit-appearance: none;
+    border-radius: 5px;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.course-section {
+    margin-bottom: 50px;
+}
+
+.section-title {
+    color: #0056d2;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Bố cục Grid */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Đặc biệt cho phần gợi ý có thể chia 2 cột lớn hơn */
+.suggestion-grid {
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+}
+
+/* Card Style */
+.course-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.course-content {
+    padding: 20px;
+}
+
+.course-content h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.status, .sub-text {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+/* Button */
+.btn-continue {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-continue:hover {
+    background-color: #0056b3;
+}
+
+
+/* RESPONSIVE */
+@media screen and (max-width:768px) {
+    .header{
+        justify-content: space-between;
+        padding: 15px;
+    }
+    .header .search{
+        display: none;
+    }
+    .header nav{
+        display: none;
+    }
+    .header .menu{
+        display: block;
+        color: white;
+        font-size: 28.8px;
+    }
+    /*Phần main */
+    main{
+        padding:10px 20px 10px 20px
+    }
+    main .hero{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
